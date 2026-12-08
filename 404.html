@@ -412,7 +412,7 @@ p,li{text-wrap:pretty}h1,h2,.sh,.lead{text-wrap:balance}
 .cred .roll{position:relative;padding:44px 0 40px}
 .cred .roll::before,.cred .roll::after{content:"";position:absolute;left:50%;width:44px;height:1px;background:var(--ice);translate:-50% 0}
 .cred .roll::before{top:0}.cred .roll::after{bottom:0}
-.crew{display:grid;grid-template-columns:repeat(2,1fr);max-width:720px;margin:0 auto}
+.crew{display:grid;grid-template-columns:repeat(3,1fr);max-width:980px;margin:0 auto}
 .crew>a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:18px;padding:10px 28px;text-decoration:none;color:var(--ink)}
 .crew>a+a{border-left:1px solid var(--line)}
 .crew .mk{height:120px;display:flex;align-items:center;justify-content:center;width:100%}
@@ -424,6 +424,11 @@ p,li{text-wrap:pretty}h1,h2,.sh,.lead{text-wrap:balance}
 .sl-valga .w{--m:url(/logos/valga-wreath.svg)}.sl-valga .c{--m:url(/logos/valga-church.svg)}.sl-valga .x{--m:url(/logos/valga-windows.svg);background:#c8913f;opacity:0}
 .sl-lootus{height:72px;aspect-ratio:502.6/153;max-width:100%}
 .sl-lootus .t{--m:url(/logos/lootuse-kula-text.svg)}.sl-lootus .r{--m:url(/logos/lootuse-kula-rays.svg)}
+.sl-tv7{height:70px;aspect-ratio:1014/372;max-width:100%}
+.sl-tv7 .o{--m:url(/logos/tv7-ring.svg)}.sl-tv7 .d{--m:url(/logos/tv7-dove.svg);background:#fff;opacity:0}.sl-tv7 .v{--m:url(/logos/tv7-tv.svg)}.sl-tv7 .s{--m:url(/logos/tv7-seven.svg)}
+.crew a:hover .sl-tv7 .o,.crew a:focus-visible .sl-tv7 .o,.crew a:hover .sl-tv7 .s,.crew a:focus-visible .sl-tv7 .s{background:#05a1c6}
+.crew a:hover .sl-tv7 .v,.crew a:focus-visible .sl-tv7 .v{background:#fff}
+.crew a:hover .sl-tv7 .d,.crew a:focus-visible .sl-tv7 .d{opacity:1}
 .crew a:hover .sl-valga .w,.crew a:focus-visible .sl-valga .w{background:#7393b5}
 .crew a:hover .sl-valga .c,.crew a:focus-visible .sl-valga .c,.crew a:hover .sl-lootus .t,.crew a:focus-visible .sl-lootus .t{background:#fff}
 .crew a:hover .sl-valga .x,.crew a:focus-visible .sl-valga .x{opacity:1}
@@ -441,7 +446,7 @@ p,li{text-wrap:pretty}h1,h2,.sh,.lead{text-wrap:balance}
 .pray,.praywith{border-left:2px solid var(--ice)}
 .pray{margin:34px 0 0;padding:4px 0 4px 18px;color:var(--muted);font-size:1rem;line-height:1.6;max-width:40em}.pray b{color:var(--ink);font-weight:500}
 .praywith{margin:44px 0 0;padding:6px 0 6px 22px}.praywith .sh{margin:0 0 8px;font-size:1.2rem}.praywith p{color:var(--muted);font-size:1rem;line-height:1.7;max-width:36em;margin:0}
-@media(max-width:760px){.ways{grid-template-columns:1fr;gap:16px}.crew{grid-template-columns:1fr;gap:34px}.crew>a+a{border-left:0;border-top:1px solid var(--line);padding-top:34px}.crew .mk{height:100px}.sl-valga{height:100px}.sl-lootus{height:60px}}
+@media(max-width:760px){.ways{grid-template-columns:1fr;gap:16px}.crew{grid-template-columns:1fr;gap:34px}.crew>a+a{border-left:0;border-top:1px solid var(--line);padding-top:34px}.crew .mk{height:100px}.sl-valga{height:100px}.sl-lootus{height:60px}.sl-tv7{height:60px}}
 
 /* ===== round 3: neutral color, cleaner type, film-cut motion ===== */
 a{text-underline-offset:.22em;text-decoration-thickness:1px}
