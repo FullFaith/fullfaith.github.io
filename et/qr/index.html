@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0b0805">
+<title>FullFaith | Kristlik filmistuudio</title>
+<meta name="description" content="FullFaith on kristlik filmistuudio Eestis. Kirikutele, kristlikele ja kogukonna projektidele teeme videoid tasuta. Koduleht, e-post, sotsiaalmeedia ja toetamine.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://fullfaith.ee/et/qr/">
+<link rel="alternate" hreflang="en" href="https://fullfaith.ee/qr/"><link rel="alternate" hreflang="et" href="https://fullfaith.ee/et/qr/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:title" content="FullFaith | Kristlik filmistuudio">
+<meta property="og:description" content="Kristlikud ja kogukonna projektid teeme tasuta.">
+<meta property="og:image" content="https://fullfaith.ee/og-share-et.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;800&family=Lexend:wght@300;400;500&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0805;--line:#2c2218;--ink:#fff;--muted:#a2927c;--ice:#e8a55d;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scrollbar-width:thin;scrollbar-color:#3a2c1e transparent}
+::selection{background:rgba(232,165,93,.32);color:#f6dfb8}
+body{position:relative;margin:0;background:var(--bg);color:var(--ink);font:300 1rem/1.6 Lexend,Arial,sans-serif;letter-spacing:.01em}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+p{margin:0}
+.col{position:relative;z-index:1;width:100%;max-width:480px;margin:0 auto;padding:0 20px;text-align:center}
+h1,h2,.act b,.don,.sh{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif}
+
+/* light (same as the site) */
+.light{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:.6;background:radial-gradient(ellipse 95% 85% at 50% 42%,transparent 28%,rgba(8,4,0,.85) 100%)}
+.lg{position:absolute;left:0;top:0;border-radius:50%;translate:-50% -50%;will-change:transform;aspect-ratio:1}
+.l-core{width:clamp(280px,60vw,560px);background:radial-gradient(circle,rgba(245,218,172,.26),rgba(255,176,94,.11) 38%,transparent 70%)}
+.l-bloom{width:clamp(760px,140vw,1600px);background:radial-gradient(circle,rgba(255,150,70,.15),rgba(255,120,60,.055) 28%,rgba(190,110,55,.075) 52%,transparent 72%)}
+body::after{content:"";position:fixed;inset:-200px;pointer-events:none;z-index:9;opacity:.06;mix-blend-mode:overlay;background:var(--grain,none) 0 0/var(--gs,220px);animation:grain .8s steps(1) infinite}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:8;mix-blend-mode:soft-light;background:linear-gradient(180deg,rgba(255,170,90,.14),transparent 45%,rgba(90,35,0,.32))}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(50px,-90px)}50%{transform:translate(90px,80px)}75%{transform:translate(110px,-60px)}100%{transform:translate(0,0)}}
+
+/* first screen: everything fits, donate button sits at the bottom */
+.screen{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(10px,2svh,22px);padding:calc(env(safe-area-inset-top,0px) + clamp(44px,6svh,60px)) 0 calc(env(safe-area-inset-bottom,0px) + clamp(14px,2.5svh,28px))}
+h1{font-weight:800;font-size:clamp(2.9rem,min(15.5vw,9.5svh),5.4rem);line-height:.9;letter-spacing:-.045em;margin:0;color:transparent;-webkit-text-fill-color:transparent;-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:1px rgba(232,165,93,.3);
+background-image:radial-gradient(var(--r,260px) circle at var(--x,50%) var(--y,40%),#f6dfb8 0%,var(--ice) 38%,#8a6238 95%)}
+.intro{font-size:clamp(.95rem,2.1svh,1.1rem);line-height:1.5;color:var(--muted);margin-top:clamp(8px,1.6svh,16px);text-wrap:balance}
+.intro b{color:#fff;font-weight:400}
+
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.2svh,12px)}
+.act{grid-column:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:clamp(54px,8.6svh,76px);padding:6px 14px;border:1px solid var(--line);border-radius:6px;background:rgba(255,235,205,.035);transition:border-color .3s,background .3s}
+.act:hover{border-color:rgba(232,165,93,.6);background:rgba(255,235,205,.06)}
+.act:active{opacity:.8}
+.act b{font-weight:600;font-size:clamp(1.1rem,2.6svh,1.3rem);line-height:1.2;color:#fff}
+.act small{font-size:.8rem;line-height:1.3;color:var(--muted);margin-top:2px}
+.act.web b{letter-spacing:.08em;font-weight:800}
+.act.so{grid-column:span 1;flex-direction:row;gap:9px;padding:6px 8px}
+.act.so svg{width:22px;height:22px;flex:none;fill:#fff}
+.act.so span{display:flex;flex-direction:column;align-items:flex-start;text-align:left;min-width:0}
+.act.so b{font-size:1.02rem}
+.act.so small{font-size:clamp(.56rem,2.55vw,.68rem);white-space:nowrap}
+.act.br{border-color:rgba(232,165,93,.65);background:rgba(232,165,93,.1)}
+.act.br small{color:#d9b98f}
+.act.br:hover{background:rgba(232,165,93,.18);border-color:var(--ice)}
+.act.more b{color:var(--ice)}
+.act.more .ic{display:flex;gap:10px;margin-top:5px}
+.act.more .ic svg{width:15px;height:15px;fill:#d9b98f}
+.act.more.vb{flex-direction:row;gap:14px}
+.act.more.vb .ic{margin:0;gap:0}
+.act.more.vb .ic i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#1b130c;border:1.5px solid var(--ice);margin-left:-8px}
+.act.more.vb .ic i:first-child{margin-left:0}
+.act.more.vb .ic svg{width:13px;height:13px}
+.act.more.vc{background:var(--ice);border-color:var(--ice)}
+.act.more.vc b{color:#0b0805}
+.act.more.vc small{color:#3a2512}
+.lang{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);right:16px;z-index:3;display:grid;place-items:center;width:30px;height:20px;border-radius:3px;opacity:.85;transition:opacity .3s,transform .3s;font:500 .62rem/1 Lexend,sans-serif;letter-spacing:.08em;color:#fff;background:rgba(255,235,205,.1)}
+.lang:hover{opacity:1;transform:translateY(-1px)}
+.lang{overflow:hidden}.lang svg{width:100%;height:100%;display:block}.lang.uk,.lang.ee{box-shadow:0 2px 10px rgba(0,0,0,.5)}
+.lang.ee{background:linear-gradient(#0072ce 0 33.34%,#000 33.34% 66.67%,#fff 66.67%);box-shadow:0 2px 10px rgba(0,0,0,.5)}
+
+.sup h2{font-weight:800;font-size:clamp(1.6rem,4.4svh,2.4rem);line-height:1.05;letter-spacing:-.02em;margin:0 0 clamp(10px,1.6svh,16px);color:#fff}
+.don{display:flex;align-items:center;justify-content:center;height:20svh;min-height:84px;max-height:190px;border-radius:6px;background:var(--ice);color:#0b0805;font-weight:800;font-size:clamp(1.6rem,4.6svh,2.4rem);letter-spacing:.01em;
+background-image:linear-gradient(110deg,transparent 38%,rgba(245,218,172,.65) 50%,transparent 62%);background-size:260% 100%;background-position:130% 0;background-repeat:no-repeat;transition:background-position .9s cubic-bezier(.2,.7,.2,1)}
+.don:hover{background-position:-30% 0}.don:active{opacity:.85}
+
+/* after scrolling: short giving info */
+.info{padding:52px 0 64px;text-align:left}
+.sh{font-weight:600;font-size:1.2rem;line-height:1.3;margin:0 0 12px;color:#fff}
+.info section+section{margin-top:40px}
+.info p,.info li{color:var(--muted);font-size:1rem;line-height:1.6}
+.info ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.info li{position:relative;padding-left:20px}.info li::before{content:"–";position:absolute;left:0}
+.info .link{color:var(--ice);text-decoration:underline;text-underline-offset:3px}
+.bank{margin-top:14px;padding:16px 18px;border:1px solid var(--line);border-radius:6px;display:flex;align-items:center;gap:12px}
+.bank code{flex:1;min-width:0;font:400 .98rem/1.5 "Courier Prime","Courier New",monospace;color:#fff;overflow-wrap:anywhere}
+.cp{background:transparent;color:var(--ice);border:1px solid rgba(232,165,93,.5);border-radius:4px;padding:8px 16px;font:500 .9rem "Bricolage Grotesque",sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.cp:hover{background:var(--ice);color:#0b0805}
+
+footer{position:relative;z-index:1;padding:26px 0 calc(24px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.8rem;text-align:center}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:repeating-linear-gradient(90deg,rgba(232,165,93,.28) 0 8px,transparent 8px 22px)}
+@media(prefers-reduced-motion:reduce){*,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="light" aria-hidden="true"><i class="lg l-bloom"></i><i class="lg l-core"></i></div>
+
+<a class="lang uk" href="/qr/" hreflang="en" lang="en" aria-label="In English" title="In English"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uks"><path d="M0,0v30h60v-30z"/></clipPath><clipPath id="ukt"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><g clip-path="url(#uks)"><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ukt)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg></a>
+<main class="col">
+<div class="screen">
+<header>
+<h1 id="big">FULLFAITH</h1>
+<p class="intro">Kristlik filmistuudio. Teeme lühifilme, muusikavideoid ja reklaame.<br><b>Kristlikud ja kogukonna projektid teeme tasuta.</b></p>
+</header>
+
+<nav class="acts" aria-label="Lingid">
+<a class="act br web" href="https://fullfaith.ee/et/"><b>FULLFAITH.EE</b><small>Rohkem infot meie kodulehel</small></a>
+<a class="act br" href="mailto:info@fullfaith.ee"><b>info@fullfaith.ee</b><small>Võta ühendust</small></a>
+<a class="act so" href="https://www.instagram.com/FullFaithproduction" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg><span><b>Instagram</b><small>@FullFaithproduction</small></span></a>
+<a class="act so" href="https://www.youtube.com/@FullFaithproduction" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span><b>YouTube</b><small>@FullFaithproduction</small></span></a>
+<a class="act br more" href="https://fullfaith.ee/et/contact/"><b>Veel sotsiaalmeediat</b><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.63 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span></a>
+</nav>
+
+<section class="sup" aria-labelledby="sup-h">
+<h2 id="sup-h">Toeta meie tööd</h2>
+<a class="don" href="https://fullfaith.ee/et/give/">Anneta</a>
+</section>
+</div>
+
+<div class="info">
+<section>
+<h2 class="sh">Kuhu sinu annetus läheb</h2>
+<ul>
+<li>Kaamerad, valgus ja tehnika</li>
+<li>Filmimise ja monteerimise tunnid</li>
+<li>Sõit võtetele</li>
+</ul>
+</section>
+<section>
+<h2 class="sh">Kuidas annetada</h2>
+<p>Kaardi või pangalingiga, ühekordselt või igakuiselt meie <a class="link" href="https://fullfaith.ee/et/give/">annetuste lehel</a>. Või tee pangaülekanne:</p>
+<div class="bank"><code>MTÜ FULLFAITH<br>EE06 2200 2210 9689 0139</code><button class="cp" type="button" data-copy="EE062200221096890139" aria-label="Kopeeri IBAN">Kopeeri</button></div>
+</section>
+<section>
+<h2 class="sh">Teised viisid aidata</h2>
+<p>Sul on tehnikat, mida sa ei kasuta? Kaamerad, valgustid, heli ja arvutid on teretulnud. <a class="link" href="mailto:info@fullfaith.ee?subject=Tehnika%20FullFaithile">Kirjuta meile</a>. Ja palu meie meeskonna ja projektide eest.</p>
+</section>
+</div>
+</main>
+<footer><div class="col">© 2026 MTÜ FullFaith · Mittetulundusühing · Registrikood 80677142</div></footer>
+<script>
+(function(){
+document.querySelectorAll('.cp').forEach(function(b){b.addEventListener('click',function(){var t=b.dataset.copy;
+function ok(){b.textContent='Kopeeritud';setTimeout(function(){b.textContent='Kopeeri'},1800)}
+if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,function(){});else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()}})});
+try{var gc=document.createElement('canvas');var Z=Math.round(220*Math.min(devicePixelRatio||1,3));gc.width=gc.height=Z;var gx=gc.getContext('2d'),im=gx.createImageData(Z,Z),d=im.data;
+for(var i=0;i<d.length;i+=4){var v=Math.pow(Math.random(),1.4)*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255}
+gx.putImageData(im,0,0);document.documentElement.style.setProperty('--grain','url('+gc.toDataURL()+')')}catch(e){}
+/* light: drifts slowly, follows your finger or mouse, and lights the FULLFAITH letters */
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches,core=document.querySelector('.l-core'),bloom=document.querySelector('.l-bloom'),big=document.getElementById('big'),
+W=innerWidth,H=innerHeight,tx=W*.5,ty=H*.12,cx=tx,cy=ty,moved=-1e9;
+addEventListener('resize',function(){W=innerWidth;H=innerHeight});
+['pointermove','pointerdown'].forEach(function(e){addEventListener(e,function(ev){tx=ev.clientX;ty=ev.clientY;moved=performance.now()},{passive:true})});
+function f(t){if(!calm&&t-moved>2500){tx=W*(.5+.22*Math.sin(t/5200));ty=H*(.14+.06*Math.cos(t/6100))}
+cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;
+core.style.transform=bloom.style.transform='translate('+cx.toFixed(1)+'px,'+cy.toFixed(1)+'px)';
+var r=big.getBoundingClientRect();big.style.setProperty('--x',(cx-r.left).toFixed(0)+'px');big.style.setProperty('--y',(cy-r.top).toFixed(0)+'px');
+if(!calm)requestAnimationFrame(f)}
+requestAnimationFrame(f);
+})();
+</script>
+</body>
+</html>
